@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "onscreenanswers": {
+      "url": "https://onscreenanswers.com/mcp",
+      "headers": { "X-OSA-Client": "cursor" }
+    }
+  }
+}

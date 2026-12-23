@@ -1,0 +1,14 @@
+{
+  "name": "onscreenanswers",
+  "displayName": "OnScreenAnswers",
+  "description": "Rehearse a technical interview in chat. Turn a real engineering decision into a clear answer, practise follow-up questions and compare two attempts.",
+  "version": "2.0.0",
+  "author": { "name": "Mika Heinonen", "email": "support@onscreenanswers.com" },
+  "homepage": "https://onscreenanswers.com/plugins",
+  "repository": "https://github.com/synthentica/onscreenanswers-cursor",
+  "logo": "assets/icon.png",
+  "license": "LicenseRef-OnScreenAnswers",
+  "keywords": ["interview", "coding", "career", "debugging", "system design"],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
