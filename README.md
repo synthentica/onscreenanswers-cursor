@@ -20,4 +20,4 @@ No OnScreenAnswers account or purchase is required for chat. Your Cursor plan an
 
 [Practise with an AI interviewer](https://onscreenanswers.com/?view=guide&mode=practice#via=cursor) or [see how live answers work](https://onscreenanswers.com/?view=guide&mode=live#via=cursor). On the separate paid website you can upload or paste a CV, add the job description and project notes, and see short suggestions with spoken-word highlighting. Live use requires permission and everyone’s consent to transcription. Chat does not start audio or a paid session.
 
-[Setup](https://onscreenanswers.com/plugins) · [Privacy](https://onscreenanswers.com/privacy) · [Support](mailto:support@onscreenanswers.com)
+[Setup](https://onscreenanswers.com/plugins) · [Terms](https://onscreenanswers.com/?view=terms) · [Privacy](https://onscreenanswers.com/privacy) · [Support](mailto:support@onscreenanswers.com)
